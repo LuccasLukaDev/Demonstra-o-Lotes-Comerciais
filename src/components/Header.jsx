@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react'
 import { PHONE_DISPLAY, WHATSAPP_LINK } from '../data.js'
 
+const CRECI = 'CRECI-170118-F'
+
 const links = [
   ['#sobre', 'O Projeto'],
   ['#comercio', 'Comércio'],
@@ -35,6 +37,7 @@ export default function Header() {
           <span className="brand__text">
             <strong>Pacaembu</strong>
             <small>Taubaté · SP</small>
+            <small className="brand__creci">{CRECI}</small>
           </span>
         </a>
 
